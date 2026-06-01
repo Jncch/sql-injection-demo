@@ -66,7 +66,7 @@ cd sql-injection-demo
 以下のコマンドでフロントエンドとバックエンドのコンテナを起動します：
 
 ```bash
-docker-compose up --build
+docker compose up --build
 ```
 
 初回起動時は依存関係のインストールに数分かかる場合があります。
@@ -207,13 +207,13 @@ admin' -- -
 コンテナを停止するには：
 
 ```bash
-docker-compose down
+docker compose down
 ```
 
 データベースも含めて完全に削除する場合：
 
 ```bash
-docker-compose down -v
+docker compose down -v
 ```
 
 ## 免責事項
